@@ -1,0 +1,5 @@
+React: shows the pages and sends requests to the server.
+Express/Node: receives the requests, runs the logic, and talks to the database.
+MongoDB: stores the data.
+
+React sends an HTTP request → Express handles it → MongoDB saves it → the response goes back → React updates the screen.
